@@ -1,3 +1,7 @@
+**Updated on Feb 01 2016:** Now Tampermonkey supports wildcard `*` as the value of [`@connect`](http://tampermonkey.net/documentation.php?ext=dhdg#_connect), so when you receive a warning like this, please click **"Always allow all domains"** button. If you don't see the button, please follow the steps below, or upgrade your Tampermonkey to v4.0.5047 and E-Hentai Downloader to 1.18.8.
+
+***
+
 If you are using the latest Tampermonkey Beta, or received a warning of "A userscript wants to access a cross-origin resource" from Tampermonkey like this, please allow all the request and turn off "@connect-src mode" at setting page.
 
 ![Warning message from Tampermonkey](https://cloud.githubusercontent.com/assets/8115912/12418811/a05975c6-beec-11e5-936a-f47c321a2d29.png)
