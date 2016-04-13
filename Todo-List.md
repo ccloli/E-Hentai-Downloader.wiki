@@ -1,10 +1,10 @@
 Here are some plans for this project, thought they'll probably be modified or removed in the future.
 
-|     | Task                                  | Priority | Difficulty    |
-| --- | ------------------------------------- | -------- | ------------- |
-| [ ] | Force abort downloading (by user)     | Normal   | Probably easy |
-| [ ] | Abort downloading with speed detect   | Normal   | Normal        |
-| [ ] | Optimize with Web Worker              | Normal   | Probably hard |
-| [ ] | Recover download progress             | Normal   | Normal        |
-| [ ] | Auto-scale Zip file                   | Low      | Hard          |
-| [ ] | Direct to zip.js                      | Low      | Hard          |
+|     | Task                                  | Priority | Difficulty    | Release |
+| --- | ------------------------------------- | -------- | ------------- | ------- |
+| [X] | Force abort downloading (by user)     | Normal   | Probably easy | [1.19.9](https://github.com/ccloli/E-Hentai-Downloader/commit/e05a5b8cafffab0e3fa3d8e04826020bf75733eb)  |
+| [ ] | Abort downloading with speed detect   | Normal   | Normal        |         |
+| [ ] | Optimize with Web Worker              | Normal   | Probably hard |         |
+| [ ] | Recover download progress             | Normal   | Normal        |         |
+| [ ] | Auto-scale Zip file                   | Low      | Hard          |         |
+| [ ] | Direct to zip.js                      | Low      | Hard          |         |
