@@ -1,6 +1,6 @@
 **Updated on Feb 01 2016:** Now Tampermonkey supports wildcard `*` as the value of [`@connect`](http://tampermonkey.net/documentation.php?ext=dhdg#_connect), so when you receive a warning like this, please click **"Always allow all domains"** button, and that's all. If you don't see the button, please follow the steps below, or upgrade your Tampermonkey to v4.0.5047 and E-Hentai Downloader to 1.18.8.
 
-![Warning message from Tampermonkey](http://r.loli.io/63ya6b.png)
+![Warning message from Tampermonkey](https://cloud.githubusercontent.com/assets/8115912/14518360/b7633d6a-0249-11e6-80c3-90205b9efbf4.png)
 
 ***
 
