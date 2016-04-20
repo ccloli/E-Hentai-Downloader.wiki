@@ -8,4 +8,4 @@ Here are some plans for this project, thought they'll probably be modified or re
 | [ ] | Recover download progress             | Normal   | Normal        |         |
 | [ ] | Auto-scale Zip file                   | Low      | Hard          |         |
 | [ ] | ~~Direct to zip.js~~                  | Removed  |               |         |
-| [X] | Direct to JSZip 3.0 (Async)           | Low      | Normal        |         |
+| [X] | Direct to JSZip 3.0 (Async)           | Low      | Normal        | [1.20](https://github.com/ccloli/E-Hentai-Downloader/commit/ed231d57f97360fffa59d12df9e4c727c095866c)    |
