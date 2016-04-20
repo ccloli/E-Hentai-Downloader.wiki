@@ -8,4 +8,4 @@ Here are some plans for this project, thought they'll probably be modified or re
 | [ ] | Recover download progress             | Normal   | Normal        |         |
 | [ ] | Auto-scale Zip file                   | Low      | Hard          |         |
 | [ ] | ~~Direct to zip.js~~                  | Removed  |               |         |
-| [ ] | Direct to JSZip 3.0 (Async)           | Low      | Normal        |         |
+| [X] | Direct to JSZip 3.0 (Async)           | Low      | Normal        |         |
