@@ -1,5 +1,7 @@
 Here are some plans for this project, thought they'll probably be modified or removed in the future.
 
+Notice that the plans that are opened in [Issues](https://github.com/ccloli/E-Hentai-Downloader/issues) by users won't be added here, and they will be closed automatically when they are released.
+
 |     | Task                                  | Priority | Difficulty    | Release |
 | --- | ------------------------------------- | -------- | ------------- | ------- |
 | [X] | Force abort downloading (by user)     | Normal   | Probably easy | [1.19.9](https://github.com/ccloli/E-Hentai-Downloader/commit/e05a5b8cafffab0e3fa3d8e04826020bf75733eb)  |
