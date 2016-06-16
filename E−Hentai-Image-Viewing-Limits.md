@@ -4,21 +4,30 @@ All these information is tested by myself, so they may not correct.
 
 - You have **5000** points every day if you logged in to E-Hentai (typically, vary based on server load)
   > Notice that your image limits usage is calculated by your IP, if you are using a public IP, the usage is from all the E-Hentai users who use the same IP with you. 
+  > 
+  > If you have a Bronze Donation (at least $20), the image limits will count by your account instead of IP. Also you can increase your image limits by donation and buying Hath Perk.
 
 - All the E-Hentai sites use the same image limits system
   > E-Hentai, Lofi@E-Hentai and ExHentai use the same image limits system, so the usage of image limits is all of these sites. 
 
-- Reaching image viewing page (get image URL) will cost **1** point
-  > When reaching image viewing page (URL looks like this: g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
+- Reaching image viewing page (get image URL) will cost **1** point by default
+  > When reaching image viewing page (URL looks like this: `g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]`), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
+  > 
+  > In the updates of Mar 03, 2016 and Mar 13, 2016, E-Hentai supported lofi images (low resolution images) and high resolution images, so the cost is also based on image size.
+  > - Auto (1280x): **1** point
+  > - 980x: **1** point
+  > - 780x: **1** point
+  > - 1600x: **3** points (probably)
+  > - 2400x: **5** points
 
 - Reaching image viewing page with _**nl**_ parameter will cost **6** points (WTF?)
-  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]), you will spend 6 points of image limits. Yes, it's true. OTL
+  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), you will spend 6 points of image limits. Yes, it's true. OTL (In fact, an URL with "nl" means **DON'T** get image from H@H but from original server)
 
 - Downloading resized image won't cost your viewing limits
   > Whether the browser fetches the image successfully or not, or how many times you fetch the image won't affect your image limits.
 
 - Downloading original image will cost **5** points
-  > When reaching original image 302 redirect page (URL looks like this: g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key], this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 5 points of image limits. But only reaching this redirect page may cost your points. That means, reaching original image URL (URL looks like this: [Host IP]/ehg/image.php?[Some GET Parameters]) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14 (because of some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
+  > When reaching original image 302 redirect page (URL looks like this: `g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key]`, this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 5 points of image limits. But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?[Some GET Parameters]`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14 (due to some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
 - Regenerates at a rate of **3** points per minute (vary based on server load)
 
