@@ -1,10 +1,10 @@
-# Tagging gallery archives and saving then by types in respective folders (Chrome and Firefox)
 In firefox or chrome we have addons that you can use to save your galleries by types (or whatever you like to) in respective folders with some few steps.
 
 ***
 
 ### EHD Settigins
 ![1](http://i.imgur.com/K0JZF8d.png)
+
 If you want to save your galleries by types (doujinshi, artistcg...) you first need to sort then and EHD have a awesome way to do this. Sorting it by types for example, go to your settings and change the zip name to {{tag}}{title} the archive name will become something like {Doujinshi}[C90][...]...
 
 ***
