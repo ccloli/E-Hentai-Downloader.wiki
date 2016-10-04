@@ -26,8 +26,10 @@ All these information is tested by myself, so they may not correct.
 - Downloading resized image won't cost your viewing limits
   > Whether the browser fetches the image successfully or not, or how many times you fetch the image won't affect your image limits.
 
-- Downloading original image will cost **5** points
-  > When reaching original image 302 redirect page (URL looks like this: `g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key]`, this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 5 points of image limits. But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?[Some GET Parameters]`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14 (due to some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
+- Downloading original image will cost **1** points **per 0.2 MB**
+  > When reaching original image 302 redirect page (URL looks like this: `g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key]`, this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 1 point per 0.2 MB of image limits (since Oct 2016 or earlier, before that it's fixed at 6 points). For example, if the original image is 2 MB, it costs 10 points, 2.1 MB also costs 10 points, but 2.2 MB costs 11 points. Have a look at this [issue](https://github.com/ccloli/E-Hentai-Downloader/issues/49) to see our tests.
+
+  > But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?...` or `[Host IP]/im/...`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14 (due to some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
 - Regenerates at a rate of **3** points per minute (vary based on server load)
 
