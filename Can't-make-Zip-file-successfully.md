@@ -1,15 +1,15 @@
-If all images are downloaded successfully, but it stuck on generating Zip file, or it downloaded but says "File not exist", that would probably means your browser don't have enough free Blob Storage space or RAM.
+If all images are downloaded successfully, but it stuck on generating Zip file, or it downloaded but says "No File", that would probably means your browser don't have enough free Blob Storage space or RAM.
 
 
 ## Possible Solution
 
 ### Chrome
 
-On Google Chrome, you may often see _File not exist_ when you saved the Zip file. It's caused by **don't have free space of Blob Storage**. For technical reason, I mentioned it on [README.md](https://github.com/ccloli/E-Hentai-Downloader#file-size-limit).
+On Google Chrome, you may often see _No File_ when you saved the Zip file. It's caused by **don't have free space of Blob Storage**. For technical reason, I mentioned it on [README.md](https://github.com/ccloli/E-Hentai-Downloader#file-size-limit).
 
-![Screenshot of file not found, sorry I can't find an English screenshot](https://cloud.githubusercontent.com/assets/8115912/13782650/ee4b34b2-eb02-11e5-8578-27cef96d6611.png)<br>(Screenshot of file not found, sorry I can't find an English screenshot)
+![Screenshot of `No File`, sorry I can't find an English screenshot](https://cloud.githubusercontent.com/assets/8115912/13782650/ee4b34b2-eb02-11e5-8578-27cef96d6611.png)<br>(Screenshot of `No File`, sorry I can't find an English screenshot)
 
-To solve the problem, just click the button **Not download? Click here to download** until you get the file. Google Chrome will automatic manage the Blob Storage and memory usage, so just try again.
+To solve the problem, just click the button **Not download? Click here to download** until you get the file. Google Chrome will automatic manage the Blob Storage and memory usage, so just try again. If it still doesn't work, try **enabling File System** to handle the larger file or using `Pages Range`.
 
 ### Firefox
 
