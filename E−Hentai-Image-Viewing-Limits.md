@@ -14,17 +14,17 @@ All these information is tested by myself, so they may not correct.
   > When reaching image viewing page (URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]`), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
   > 
   > In the updates of Mar 03, 2016 and Mar 13, 2016, E-Hentai supported lofi images (low resolution images) and high resolution images, so the cost is also based on image size.
-  > - Auto (1280x): **1** point
-  > - 980x: **1** point
-  > - 780x: **1** point
-  > - 1600x: **3** points
-  > - 2400x: **5** points
+  > - Auto (1280x): **1** point (**6** points without loading from H@H)
+  > - 980x: **1** point (**6** points without loading from H@H)
+  > - 780x: **1** point (**6** points without loading from H@H)
+  > - 1600x: **3** points (**8** points without loading from H@H)
+  > - 2400x: **5** points (**10** points without loading from H@H)
 
-- Reaching image viewing page with _**nl**_ parameter will cost **6** points (WTF?)
-  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), you will spend 6 points of image limits. Yes, it's true. OTL (In fact, an URL with "nl" means **DON'T** get image from H@H but from original server)
+- Reaching image viewing page with _**nl**_ parameter will cost more points
+  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), the image will be loaded from E-Hentai server instead of H@H network, and it'll cost more points of image limits. Based on your resolution, it'll cost around 6-10 points, see previous section for details.
 
 - Downloading resized image won't cost your viewing limits
-  > Whether the browser fetches the image successfully or not, or how many times you fetch the image won't affect your image limits.
+  > Whether the browser fetches the image successfully or not, or how many times you fetch the image, it won't affect your image limits, it costs only when you're reaching the image page.
 
 - Downloading original image will cost **1** points **per 0.1 MB**
   > When reaching original image 302 redirect page (URL looks like this: `e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key]`, it's the link of "Download original [X] x [Y] [File Size] source"), you will spend 1 point per 0.1 MB of image limits (since Aug 2019 or earlier. Before that it's 1 point per 0.2 MB, less than 0.2 MB is not counted, and before Oct 2016 or earlier it's fixed at 6 points per image). For example, if the original image is 2 MB, it costs 20 points, 2.1 MB costs 21 points, but 2.05 MB costs 21 points, too. ~~Have a look at this [issue](https://github.com/ccloli/E-Hentai-Downloader/issues/49) to see our tests.~~
