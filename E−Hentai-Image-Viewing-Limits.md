@@ -11,7 +11,7 @@ All these information is tested by myself, so they may not correct.
   > E-Hentai, Lofi@E-Hentai and ExHentai use the same image limits system, so the usage of image limits is all of these sites. 
 
 - Reaching image viewing page (get image URL) will cost **1** point by default
-  > When reaching image viewing page (URL looks like this: `g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]`), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
+  > When reaching image viewing page (URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]`), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
   > 
   > In the updates of Mar 03, 2016 and Mar 13, 2016, E-Hentai supported lofi images (low resolution images) and high resolution images, so the cost is also based on image size.
   > - Auto (1280x): **1** point
@@ -21,7 +21,7 @@ All these information is tested by myself, so they may not correct.
   > - 2400x: **5** points
 
 - Reaching image viewing page with _**nl**_ parameter will cost **6** points (WTF?)
-  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), you will spend 6 points of image limits. Yes, it's true. OTL (In fact, an URL with "nl" means **DON'T** get image from H@H but from original server)
+  > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), you will spend 6 points of image limits. Yes, it's true. OTL (In fact, an URL with "nl" means **DON'T** get image from H@H but from original server)
 
 - Downloading resized image won't cost your viewing limits
   > Whether the browser fetches the image successfully or not, or how many times you fetch the image won't affect your image limits.
@@ -34,6 +34,6 @@ All these information is tested by myself, so they may not correct.
 
 - Regenerates at a rate of **3** points per minute (vary based on server load)
 
-- Your image limits can be seen at http://g.e-hentai.org/home.php
+- Your image limits can be seen at https://e-hentai.org/home.php
 
 - You can reset your image limits by paying your GP or credits
