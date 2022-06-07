@@ -35,9 +35,9 @@ All these information is tested by myself, so they may not correct.
 - If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06
   > If you don't have enough limits even outside peak hours, you need to spend GPs, too.
   > 
-  > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 43 GPs.
+  > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 42 GPs.
   > 
-  > For what is "Peak Hours", see the full update logs from E-Hentai:
+  > For what is "Peak Hours", see the full update logs from E-Hentai below. In short, download original images during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
   > 
   > > Using the "Download source image" function will now consume GP during peak hours. "Peak hours" for this purpose is (in UTC) weekdays between 14:00 and 20:00, and weekends between Saturday 14:00 until Sunday 20:00. This will also be used outside of peak hours if the image viewing limit is exhausted.
   > > 
