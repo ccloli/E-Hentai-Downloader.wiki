@@ -32,6 +32,20 @@ All these information is tested by myself, so they may not correct.
 
   > But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?...` or `[Host IP]/im/...`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14, script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
+- If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06
+  > If you don't have enough limits even outside peak hours, you need to spend GPs, too.
+  > 
+  > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 43 GPs.
+  > 
+  > For what is "Peak Hours", see the full update logs from E-Hentai:
+  > 
+  > > Using the "Download source image" function will now consume GP during peak hours. "Peak hours" for this purpose is (in UTC) weekdays between 14:00 and 20:00, and weekends between Saturday 14:00 until Sunday 20:00. This will also be used outside of peak hours if the image viewing limit is exhausted.
+  > > 
+  > > The GP cost is the same as what it would be for resetting the image limit, and also the same as the archiver cost for including it in an archive for a donator.
+  > > 
+  > > For database health reasons, this function will consume 1000 GP at a time, adding a "hidden" full image quota which is drawn from until it is exhausted.
+  
+
 - Regenerates at a rate of **3** points per minute (vary based on server load)
 
 - Your image limits can be seen at https://e-hentai.org/home.php
