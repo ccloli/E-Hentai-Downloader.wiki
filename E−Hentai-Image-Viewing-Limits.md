@@ -38,9 +38,11 @@ All these information is tested by myself, so they may not correct.
   > 
   > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 42 GPs.
   > 
-  > If you're a donator, you'll not being charged by GPs since 2022-06-07
+  > If you're a donator, you'll not being charged by GPs since 2022-06-07.
   > 
-  > For what is "Peak Hours", see the full update logs from E-Hentai below. In short, if you're not a donator, download original images of old galleries during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
+  > In short, if you're not a donator, during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, download original images of galleries which is at least 7 days ago, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
+  >
+  > For what is "Peak Hours", see the full update logs from E-Hentai below. 
   > 
   > > 2022-06-06
   > >
