@@ -60,7 +60,7 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   > > - It no longer applies for donators.
   
 
-- 限额的已使用量每分钟减少 **3** 点
+- 限额的已使用量每分钟恢复 ~~**3**~~ **9** 点（视服务器负载）
 
 - 你的浏览限额可以在 https://e-hentai.org/home.php 看见
 
