@@ -61,7 +61,7 @@ All these information is tested by myself, so they may not correct.
   > > - It no longer applies for donators.
   
 
-- Regenerates at a rate of **3** points per minute (vary based on server load)
+- Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
 - Your image limits can be seen at https://e-hentai.org/home.php
 
