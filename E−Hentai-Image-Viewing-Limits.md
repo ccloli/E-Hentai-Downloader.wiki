@@ -32,18 +32,31 @@ All these information is tested by myself, so they may not correct.
 
   > But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?...` or `[Host IP]/im/...`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14, script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
-- If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06
+- ~~If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06~~
+  If it's in "Peak Hours", downloading original images of 7 days earlier galleries will cost your GPs since 2022-06-07
   > If you don't have enough limits even outside peak hours, you need to spend GPs, too.
   > 
   > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 42 GPs.
   > 
-  > For what is "Peak Hours", see the full update logs from E-Hentai below. In short, download original images during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
+  > If you're a donator, you'll not being charged by GPs since 2022-06-07
   > 
+  > For what is "Peak Hours", see the full update logs from E-Hentai below. In short, if you're not a donator, download original images of old galleries during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
+  > 
+  > > 2022-06-06
+  > >
   > > Using the "Download source image" function will now consume GP during peak hours. "Peak hours" for this purpose is (in UTC) weekdays between 14:00 and 20:00, and weekends between Saturday 14:00 until Sunday 20:00. This will also be used outside of peak hours if the image viewing limit is exhausted.
   > > 
   > > The GP cost is the same as what it would be for resetting the image limit, and also the same as the archiver cost for including it in an archive for a donator.
   > > 
   > > For database health reasons, this function will consume 1000 GP at a time, adding a "hidden" full image quota which is drawn from until it is exhausted.
+  >
+  > > 2022-06-07
+  > >
+  > > A couple of minor tweaks to the "Download source image" changes, since it dropped the utilization by a lot more than we needed it to:
+  > >
+  > > - It no longer applies to galleries posted in the last 7 days.
+  > >
+  > > - It no longer applies for donators.
   
 
 - Regenerates at a rate of **3** points per minute (vary based on server load)
