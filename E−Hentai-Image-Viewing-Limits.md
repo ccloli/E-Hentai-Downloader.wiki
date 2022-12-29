@@ -33,7 +33,7 @@ All these information is tested by myself, so they may not correct.
   > But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?...` or `[Host IP]/im/...`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14, script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
 - ~~If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06~~  
-  If it's in "Peak Hours", downloading original images of ~~7~~ 30 days earlier galleries will cost your GPs since 2022-06-07
+  If it's in "Peak Hours", downloading original images of ~~7~~ ~~30~~ 90 days earlier galleries will cost your GPs since ~~2022-06-07~~ 2022-11-25
   > If you don't have enough limits even outside peak hours, you need to spend GPs, too.
   > 
   > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 42 GPs.
@@ -59,6 +59,12 @@ All these information is tested by myself, so they may not correct.
   > > - It no longer applies to galleries posted in the last ~~7~~ 30 days.
   > >
   > > - It no longer applies for donators.
+  >
+  > > 2022-11-25
+  > > 
+  > > - One of two new image servers that replace the current oldest image server is now live. (The second one will probably go live in about a month.)
+  > > 
+  > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
   
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
