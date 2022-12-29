@@ -32,14 +32,15 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
 > 但是只有访问这个跳转页会消耗限额，这意味着，访问最终的图片地址（URL 类似于 `[服务器 IP]/ehg/image.php?...` 或者 `[服务器 IP]/im/...`）将不会消耗限额。所以在 E-Hentai Downloader ~~1.12~~ 1.14 中，当原始图片下载失败后，脚本将访问最终的图片地址进行下载（在旧版本中，脚本将访问之前的跳转页）
 
 - ~~自 2022 年 6 月 6 日起，如果位于网站的高负载时间段（Peak Hours），下载原始图片将消耗 GP 而不是限额~~  
-  自 2022 年 6 月 7 日起，如果位于网站的高负载时间段（Peak Hours），下载 ~~7~~ 30 天前的 gallery 的原始图片将消耗 GP 而不是限额
+  ~~自 2022 年 6 月 7 日起，如果位于网站的高负载时间段（Peak Hours），下载 ~~7~~ ~~30~~ 90 天前的 gallery 的原始图片将消耗 GP 而不是限额~~  
+  自 2022 年 11 月 25 日起，如果位于网站的高负载时间段（Peak Hours），下载 90 天前的 gallery 的原始图片将消耗 GP 而不是限额~~
   > 如果在该时间段外下载，且已消耗所有的限额，将自动使用 GP 下载。
   > 
   > GP 的消耗与重置限额的消耗等值，目前预估是每点限额对应 2 GP，如前的一张 2.05 MB 图片将消耗 21 点，那么在高负载时间段或者在没有限额时，应该会消耗 42 GP。
   > 
   > 如果你是捐赠者，则不会消耗 GP。
   > 
-  > 简而言之，如果你不是捐赠者，在工作日的 14:00 至 20:00 以及周六 14:00 至周日 20:00（以 UTC 计算），或该时间段外但没有限额的情况下下载 30 天前的 gallery 的原始图片，将一次性预先支付 1000 GP 用于本次与后续下载，直至该额度用完再次预支。
+  > 简而言之，如果你不是捐赠者，在工作日的 14:00 至 20:00 以及周六 14:00 至周日 20:00（以 UTC 计算），或该时间段外但没有限额的情况下下载 90 天前的 gallery 的原始图片，将一次性预先支付 1000 GP 用于本次与后续下载，直至该额度用完再次预支。
   > 
   > 关于 "Peak Hours" 的定义，请参阅如下的 E-Hentai 的更新日志：
   > 
@@ -58,6 +59,12 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   > > - It no longer applies to galleries posted in the last ~~7~~ 30 days.
   > >
   > > - It no longer applies for donators.
+  >
+  > > 2022-11-25
+  > > 
+  > > - One of two new image servers that replace the current oldest image server is now live. (The second one will probably go live in about a month.)
+  > > 
+  > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
   
 
 - 限额的已使用量每分钟恢复 ~~**3**~~ **9** 点（视服务器负载）
