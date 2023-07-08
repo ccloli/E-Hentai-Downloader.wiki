@@ -33,7 +33,7 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
 
 - ~~自 2022 年 6 月 6 日起，如果位于网站的高负载时间段（Peak Hours），下载原始图片将消耗 GP 而不是限额~~  
   ~~自 2022 年 6 月 7 日起，如果位于网站的高负载时间段（Peak Hours），下载 ~~7~~ ~~30~~ 90 天前的 gallery 的原始图片将消耗 GP 而不是限额~~  
-  自 2022 年 11 月 25 日起，如果位于网站的高负载时间段（Peak Hours），下载 90 天前的 gallery 的原始图片将消耗 GP 而不是限额~~
+  自 2022 年 11 月 25 日起，如果位于网站的高负载时间段（Peak Hours），下载 90 天前的 gallery 的原始图片将消耗 GP 而不是限额
   > 如果在该时间段外下载，且已消耗所有的限额，将自动使用 GP 下载。
   > 
   > GP 的消耗与重置限额的消耗等值，目前预估是每点限额对应 2 GP，如前的一张 2.05 MB 图片将消耗 21 点，那么在高负载时间段或者在没有限额时，应该会消耗 42 GP。
@@ -66,6 +66,7 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   > > 
   > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
   
+- [未确认] 下载 1 年前的 gallery 的原始图片将消耗 GP
 
 - 限额的已使用量每分钟恢复 ~~**3**~~ **9** 点（视服务器负载）
 
