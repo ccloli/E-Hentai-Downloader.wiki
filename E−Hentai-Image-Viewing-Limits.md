@@ -67,7 +67,8 @@ All these information is tested by myself, so they may not correct.
   > > - One of two new image servers that replace the current oldest image server is now live. (The second one will probably go live in about a month.)
   > > 
   > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
-  
+
+- [Not confirmed] Downloading original images uploaded 1 year ago requires GP
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
