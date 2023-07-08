@@ -68,7 +68,14 @@ All these information is tested by myself, so they may not correct.
   > > 
   > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
 
-- [Not confirmed] Downloading original images uploaded 1 year ago requires GP
+- Downloading original images uploaded 1 year ago requires GP
+  > 2023-07-07
+  >
+  > - Galleries posted more than 1 year ago now always require GP to use the "download original image" links. As before, galleries uploaded 3-12 months ago can still use this function with the image quota outside of peak hours, while galleries uploaded less than 3 months ago can do this even during peak hours.
+  >
+  >   (This still doesn't apply to donators, whose image limits are tied to account rather than IP address and thus cannot be "refreshed" just by switching IP)
+
+
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
