@@ -78,15 +78,15 @@ All these information is tested by myself, so they may not correct.
 - If you don't have GP, it'll exchange credit to GP automatically
   > 2023-07-11
   >
-  > The archiver now always charges downloads in GP.
+  > - The archiver now always charges downloads in GP.
   >
-  > The archiver and full image downloads now both auto-convert Credits to GP using the "High" rate from the last 24 hours in the exchange if you have a Credit balance but insufficient GP. (In other words, you can still usually eke out a 1-2% better rate by converting manually, but doing so is no longer essential.)
+  > - The archiver and full image downloads now both auto-convert Credits to GP using the "High" rate from the last 24 hours in the exchange if you have a Credit balance but insufficient GP. (In other words, you can still usually eke out a 1-2% better rate by converting manually, but doing so is no longer essential.)
   >
-  > The amount of free daily credits for visiting EH was increased.
+  > - The amount of free daily credits for visiting EH was increased.
   >
   > 2023-07-13
   >
-  > The image limit reset function on the Home page now also always charges GP and uses the new auto-converting function.
+  > - The image limit reset function on the Home page now also always charges GP and uses the new auto-converting function.
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
