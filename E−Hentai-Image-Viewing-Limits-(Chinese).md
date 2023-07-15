@@ -73,6 +73,20 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   >
   >   (This still doesn't apply to donators, whose image limits are tied to account rather than IP address and thus cannot be "refreshed" just by switching IP)
 
+
+- 如果你没有足够的 GP，将自动转换 credit 为 GP
+  > 2023-07-11
+  >
+  > - The archiver now always charges downloads in GP.
+  >
+  > - The archiver and full image downloads now both auto-convert Credits to GP using the "High" rate from the last 24 hours in the exchange if you have a Credit balance but insufficient GP. (In other words, you can still usually eke out a 1-2% better rate by converting manually, but doing so is no longer essential.)
+  >
+  > - The amount of free daily credits for visiting EH was increased.
+  >
+  > 2023-07-13
+  >
+  > - The image limit reset function on the Home page now also always charges GP and uses the new auto-converting function.
+
 - 限额的已使用量每分钟恢复 ~~**3**~~ **9** 点（视服务器负载）
 
 - 你的浏览限额可以在 https://e-hentai.org/home.php 看见
