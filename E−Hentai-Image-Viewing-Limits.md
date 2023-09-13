@@ -28,7 +28,7 @@ All these information is tested by myself, so they may not correct.
 - Reaching image viewing page with _**nl**_ parameter will cost more points
   > When reaching image viewing page with "nl" parameter (After clicking "Click here if the image fails loading", this parameter will be added. URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]?nl=[NL variable]`), the image will be loaded from E-Hentai server instead of H@H network, and it'll cost more points of image limits. Based on your resolution, it'll cost ~~around 6-10 points~~ base point + 50 points, see previous section for details.
   > 
-  > The cost of reload image has been increased from 5 points to 50 points since around 2023-09.
+  > The cost of reload image has been increased from 5 points to 50 points since around 2023-09, but Source Nexus is still at 5 points.
 
 - Downloading resized image won't cost your viewing limits
   > Whether the browser fetches the image successfully or not, or how many times you fetch the image, it won't affect your image limits, it costs only when you're reaching the image page.
