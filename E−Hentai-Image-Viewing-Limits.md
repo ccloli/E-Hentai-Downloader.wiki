@@ -20,7 +20,7 @@ All these information is tested by myself, so they may not correct.
   > - 1600x: **3** points (**53** points without loading from H@H)
   > - 2400x: **5** points (**55** points without loading from H@H)
 
-- If Source Nexus hath perk is available, the cost is resolution option based cost + **1** points **per 0.1 MB**
+- If Source Nexus hath perk is available, and original image is loaded, the cost is resolution option based cost + **1** points **per 0.1 MB**
   > The additional cost should be the same as downloading original images.
   > 
   > There's no additional file size cost before around 2023-07-18, only resolution option based cost is applied.
