@@ -7,7 +7,7 @@ All these information is tested by myself, so they may not correct.
   > 
   > You can increase your image limits by donation to at least _Bronze Star_ ($20) or buying _More Pages_ Hath Perk. If you've donated, or purchased the Hath Perk (since 2024-08-26), the image limits will be counted by your account instead of IP.
   >
-  > Since 2024-08-26, you can't see your image limits usage if your account is IP based. If you've used up your limits, you can still browsing normal 1280x images without any errors, but downloading original images will cost GPs as usual.
+  > Since 2024-08-26, you can't see your image limits usage if your account is IP-based, only see whether you've used up or not. If you've used up your limits, you can still browsing normal 1280x images without any errors, but downloading original images will cost GPs as usual.
 
 - All the E-Hentai sites use the same image limits system
   > E-Hentai, Lofi@E-Hentai and ExHentai use the same image limits system, so the usage of image limits is all of these sites. 
@@ -35,19 +35,19 @@ All these information is tested by myself, so they may not correct.
   > 
   > The cost of reload image has been increased from 5 points to 50 points since around 2023-09, but Source Nexus is still at 5 points.
 
-- Downloading resized image won't cost your viewing limits
-  > Whether the browser fetches the image successfully or not, or how many times you fetch the image, it won't affect your image limits, it costs only when you're reaching the image page.
-
 - Downloading original image will cost **1** point **per 0.1 MB**
   > When reaching original image 302 redirect page (URL looks like this: `e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key]`, it's the link of "Download original [X] x [Y] [File Size] source"), you will spend 1 point per 0.1 MB of image limits (since Aug 2019 or earlier. Before that it's 1 point per 0.2 MB, less than 0.2 MB is not counted, and before Oct 2016 or earlier it's fixed at 6 points per image). For example, if the original image is 2 MB, it costs 20 points, 2.1 MB costs 21 points, but 2.05 MB costs 21 points, too. ~~Have a look at this [issue](https://github.com/ccloli/E-Hentai-Downloader/issues/49) to see our tests.~~
-
-
+  >
   > But only reaching this redirect page will cost your points. That means, reaching real image URL (looks like `[Host IP]/ehg/image.php?...` or `[Host IP]/im/...`) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14, script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
+
+- Downloading image file itself won't cost your viewing limits
+  > Whether the browser loads the image file successfully or not, or how many times you access the image file, it won't affect your image limits, it counts only when you reaches the image page or the original image redirect link.
 
 - ~~If it's in "Peak Hours", downloading original images will cost your GPs since 2022-06-06~~  
   ~~If it's in "Peak Hours", downloading original images of ~~7~~ 30 days earlier galleries will cost your GPs since 2022-06-07~~  
   If it's in "Peak Hours", downloading original images of 90 days earlier galleries will cost your GPs since 2022-11-25  
-
+  > For affected galleries, when it's in peak hours, the script will add [P] mark after estimated costs.
+  > 
   > If you don't have enough limits even outside peak hours, you need to spend GPs, too.
   > 
   > The GP cost should be around the double of your limit costs, like a 2.05 MB image costs 21 points, at peak hours or you don't have limits, it'll cost around 42 GPs.
@@ -81,6 +81,8 @@ All these information is tested by myself, so they may not correct.
   > > - Increased the cutoff for how old a gallery has to be before it charges GP for original file downloads during peak hours from 30 days to 90 days.
 
 - Downloading original images uploaded 1 year ago requires GP
+  > For affected galleries, the script will add [A] mark after estimated costs.
+  > 
   > 2023-07-07
   >
   > - Galleries posted more than 1 year ago now always require GP to use the "download original image" links. As before, galleries uploaded 3-12 months ago can still use this function with the image quota outside of peak hours, while galleries uploaded less than 3 months ago can do this even during peak hours.
@@ -102,6 +104,6 @@ All these information is tested by myself, so they may not correct.
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
-- Your image limits can be seen at <https://e-hentai.org/home.php>, execpt your account is IP-based limits (since 2024-08-26)
+- If your account is account-based image limits, you can see your usages at <https://e-hentai.org/home.php>; If your account is IP-based limits, you can only see if you've used it up or not (since 2024-08-26)
 
-- You can reset your image limits by paying your GP or credits, or unlock account-based limits for 24 hours with 20k GPs (since 2024-08-26 for IP-based account)
+- You can reset your image limits by paying your GP or credits, or for IP-based account, you can unlock account-based limits for 24 hours with 20k GPs (since 2024-08-26)
