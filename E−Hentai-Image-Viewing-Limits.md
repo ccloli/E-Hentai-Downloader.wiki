@@ -5,7 +5,9 @@ All these information is tested by myself, so they may not correct.
 - You have **5000** points every day if you logged in to E-Hentai (typically, vary based on server load)
   > Notice that your image limits usage is calculated by your IP, if you are using a public IP, the usage is from all the E-Hentai users who use the same IP with you. 
   > 
-  > If you have a Bronze Donation (at least $20), the image limits will count by your account instead of IP. Also you can increase your image limits by donation or buying Hath Perk.
+  > You can increase your image limits by donation to at least _Bronze Star_ ($20) or buying _More Pages_ Hath Perk. If you've donated, or purchased the Hath Perk (since 2024-08-26), the image limits will be counted by your account instead of IP.
+  >
+  > Since 2024-08-26, you can't see your image limits usage if your account is IP based. If you've used up your limits, you can still browsing normal 1280x images without any errors, but downloading original images will cost GPs as usual.
 
 - All the E-Hentai sites use the same image limits system
   > E-Hentai, Lofi@E-Hentai and ExHentai use the same image limits system, so the usage of image limits is all of these sites. 
@@ -13,14 +15,17 @@ All these information is tested by myself, so they may not correct.
 - Reaching image viewing page (get image URL) will cost **1** point by default
   > When reaching image viewing page (URL looks like this: `e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]`), you will spend 1 point of image limits. Whether the browser fetches the resized image successfully or not, or how many times you fetch the resized image won't affect your image limits.
   > 
-  > In the updates of Mar 03, 2016 and Mar 13, 2016, E-Hentai supported lofi images (low resolution images) and high resolution images, so the cost is also based on image size.
+  > In the updates of 2016-03-03 and 2016-03-13, E-Hentai supported lofi images (low resolution images) and higher resolution images, so the cost is also based on image size.
+  >
+  > The cost of loading from source servers (not from H@H) has been increased from 5 points to 50 points since around 2023-09.
+  >  
   > - Auto (1280x): **1** point (**51** points without loading from H@H)
   > - 980x: **1** point (**51** points without loading from H@H)
   > - 780x: **1** point (**51** points without loading from H@H)
   > - 1600x: **3** points (**53** points without loading from H@H)
   > - 2400x: **5** points (**55** points without loading from H@H)
 
-- If Source Nexus hath perk is available, and original image is loaded, the cost is resolution option based cost + **1** points **per 0.1 MB**
+- If Source Nexus hath perk is available, and original image is loaded, the cost is the resolution option based cost + **1** points **per 0.1 MB**
   > The additional cost should be the same as downloading original images.
   > 
   > There's no additional file size cost before around 2023-07-18, only resolution option based cost is applied.
@@ -97,6 +102,6 @@ All these information is tested by myself, so they may not correct.
 
 - Regenerates at a rate of ~~**3**~~ **9** points per minute (vary based on server load)
 
-- Your image limits can be seen at https://e-hentai.org/home.php
+- Your image limits can be seen at <https://e-hentai.org/home.php>, execpt your account is IP-based limits (since 2024-08-26)
 
-- You can reset your image limits by paying your GP or credits
+- You can reset your image limits by paying your GP or credits, or unlock account-based limits for 24 hours with 20k GPs (since 2024-08-26 for IP-based account)
