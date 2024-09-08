@@ -54,7 +54,7 @@ All these information is tested by myself, so they may not correct.
   > 
   > If you're a donator, you'll not being charged by GPs since 2022-06-07.
   > 
-  > In short, if you're not a donator, during weekdays at 14:00-20:00, or from Saturday 14:00 to Sunday 20:00 (in UTC), or not in these ranges but used up image limits, download original images of galleries which is at least 90 days ago, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
+  > In short, if you're not a donator, during Monday to Saturday at 14:00-20:00, or Sunday at 05:00-20:00 (in UTC), or not in these ranges but used up image limits, download original images of galleries which is at least 90 days ago, will "prepurchase" 1000 GPs for this and next downloads, until it used up and "prepurchase" again.
   >
   > For what is "Peak Hours", see the full update logs from E-Hentai below. 
   > 
@@ -73,6 +73,10 @@ All these information is tested by myself, so they may not correct.
   > > - It no longer applies to galleries posted in the last ~~7~~ 30 days.
   > >
   > > - It no longer applies for donators.
+  >
+  > > 2022-08-07
+  > >
+  > > - Adjusted the "peak hours" used by original image downloading to better match the actual measured peak periods. It is now between 14:00 and 20:00 UTC Monday-Saturday, and between 05:00 and 20:00 UTC on Sundays.
   >
   > > 2022-11-25
   > > 
