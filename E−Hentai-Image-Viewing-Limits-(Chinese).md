@@ -54,7 +54,7 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   > 
   > 如果你是捐赠者，则不会消耗 GP。
   > 
-  > 简而言之，如果你不是捐赠者，在工作日的 14:00 至 20:00 以及周六 14:00 至周日 20:00（以 UTC 计算），或该时间段外但没有限额的情况下下载 90 天前的 gallery 的原始图片，将一次性预先支付 1000 GP 用于本次与后续下载，直至该额度用完再次预支。
+  > 简而言之，如果你不是捐赠者，在周一至周六的 14:00 至 20:00 以及周日 05:00 至 20:00（以 UTC 计算），或该时间段外但没有限额的情况下下载 90 天前的 gallery 的原始图片，将一次性预先支付 1000 GP 用于本次与后续下载，直至该额度用完再次预支。
   > 
   > 关于 "Peak Hours" 的定义，请参阅如下的 E-Hentai 的更新日志：
   > 
@@ -73,6 +73,10 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
   > > - It no longer applies to galleries posted in the last ~~7~~ 30 days.
   > >
   > > - It no longer applies for donators.
+  >
+  > > 2022-08-07
+  > > 
+  > > - Adjusted the "peak hours" used by original image downloading to better match the actual measured peak periods. It is now between 14:00 and 20:00 UTC Monday-Saturday, and between 05:00 and 20:00 UTC on Sundays.
   >
   > > 2022-11-25
   > > 
